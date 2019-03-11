@@ -1,0 +1,1 @@
+  App should be adapted for mobile browsers. So we use adaptive design
