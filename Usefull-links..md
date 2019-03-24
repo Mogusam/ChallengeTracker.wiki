@@ -2,7 +2,7 @@
 ## Lecture "Using liquibase for database migrations":
 https://www.youtube.com/watch?v=tJWoSUUEFgs
 ## Real app Spring boot + Liquibase:
-Using Liquibase with Spring Boot for Database Migrations
+https://www.youtube.com/watch?v=7VeODrRkHXg
 ## Using of sql files in xml config and some gradle tasks:
 https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle
 http://sergeydanilov.blogspot.com/2015/05/liquibase-gradle.html
