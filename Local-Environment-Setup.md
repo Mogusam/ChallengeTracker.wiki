@@ -6,3 +6,6 @@
 
 
 ***
+* git clone git@github.com:Mogusam/ChallengeTracker.git
+* import server-app with gradle
+* change spring.datasource.url, spring.datasource.username, spring.datasource.password in resourse/application.properties
