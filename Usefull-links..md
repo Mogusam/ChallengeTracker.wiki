@@ -12,3 +12,5 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-in
 # Heroku
 heroku + spring boot
 https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku
+free cource about deploy app to heroku
+https://classroom.udacity.com/courses/ud272
