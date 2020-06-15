@@ -3,6 +3,7 @@
 https://www.youtube.com/watch?v=tJWoSUUEFgs
 ## Real app Spring boot + Liquibase:
 https://www.youtube.com/watch?v=7VeODrRkHXg
+
 ## Using of sql files in xml config and some gradle tasks:
 https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle
 http://sergeydanilov.blogspot.com/2015/05/liquibase-gradle.html
@@ -14,3 +15,6 @@ heroku + spring boot
 https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku
 free cource about deploy app to heroku
 https://classroom.udacity.com/courses/ud272
+
+#Sptingboot+react+gradle
+https://blog.indrek.io/articles/serving-react-apps-from-spring-boot/
