@@ -18,3 +18,7 @@ https://classroom.udacity.com/courses/ud272
 
 #Sptingboot+react+gradle
 https://blog.indrek.io/articles/serving-react-apps-from-spring-boot/
+
+
+#React coponents list with overview
+https://dev.to/davidepacilio/35-free-react-templates-and-themes-32ci
