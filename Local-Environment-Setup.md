@@ -24,6 +24,7 @@ For local start applicatiob with alternate jdk (non JAVA_HOME and non in path) s
 install node and npm
 
 update  current versions in **`node`** sections in main `build.gradle`
+
 install react modules:
 * `npm install classnames --sav`
 * `npm install -S react-ga`
