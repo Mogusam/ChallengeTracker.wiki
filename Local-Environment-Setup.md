@@ -33,3 +33,5 @@ install react modules:
 
 see this list and short describe here:
 _webapp/npm_modules_install.me_
+
+As a UI core  we choose cruip template. See documentation here: [cruip framework documentation]( https://docs.cruip.com/)
