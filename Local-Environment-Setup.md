@@ -10,14 +10,14 @@ For local start applicatiob with alternate jdk (non JAVA_HOME and non in path) s
 * Preferably use Gradle Wrapper distributed with project sources (or install Gradle version 5.0+)
 ### PostgreSQL
 * download and install PostgreSql db ver 10.7.1+
-
+* change spring.datasource.url, spring.datasource.username, spring.datasource.password, server.port in resourse/application.properties
+* create local database with name 'challenge_tracker'
 
 ***
 * add SSH key
 * git clone git@github.com:Mogusam/ChallengeTracker.git
 * import server-app with gradle
-* change spring.datasource.url, spring.datasource.username, spring.datasource.password, server.port in resourse/application.properties
-* create local database with name 'challenge_tracker'
+
 
 ***
 ## UI part
